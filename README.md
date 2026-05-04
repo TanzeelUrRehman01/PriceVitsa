@@ -74,10 +74,6 @@ project/
 
 ---
 
-## Visuals
-
-
-
 ## Installation & Local Setup
 
 ### Step 1: Clone or Create Project Directory
@@ -216,6 +212,15 @@ The app will open in your browser at `http://localhost:8501`
 3. **Model Evaluation**: Performance metrics, coefficient analysis, diagnostic plots
 
 ---
+## Visuals
+#Dashboard
+<img width="1366" height="1169" alt="Dashboard" src="https://github.com/user-attachments/assets/c05c1998-ce4b-4176-8564-ec6288f50e12" />
+#Analysis
+<img width="1353" height="607" alt="Analysis" src="https://github.com/user-attachments/assets/a28f28a1-eb7a-424c-b30f-a164bce25322" />
+#Model Evaluation
+<img width="1366" height="3238" alt="Model_Evaluation" src="https://github.com/user-attachments/assets/f7e6b912-4777-4753-a3fe-248acda0ff35" />
+#EDA
+<img width="1366" height="8214" alt="EDA" src="https://github.com/user-attachments/assets/a4d95567-207b-4fe5-877e-e82b7b491335" />
 
 ## API Documentation
 
